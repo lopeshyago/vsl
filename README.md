@@ -1,12 +1,11 @@
-# Landing Fusion (VSL + WhatsApp X1)
+# Landingpage PRO (VSL + WhatsApp X1)
 
 Landing page estática, moderna e responsiva, com CTA único para WhatsApp. Inclui `Dockerfile` e configuração Nginx para deploy via EasyPanel.
 
-## Ajustes necessários
+## Ajustes
 
-- Substitua o número do WhatsApp:
-  - Em `index.html` (anchor do CTA): procure por `SEU_NUMERO_AQUI` e troque por DDI+DDD+número, por exemplo: `5599999999999`.
-  - Em `script.js`, altere `defaultNumber` para o mesmo número.
+- Número do WhatsApp já configurado: `+55 21 99177-9372` (`5521991779372`).
+  - Para alterar, edite em `index.html` o href do botão principal e em `script.js` o `defaultNumber`.
 - Quando a VSL estiver pronta:
   - Troque o placeholder em `index.html` na seção `#vsl` por um `<video>` com seu arquivo ou um `<iframe>` do YouTube/Vimeo.
 - Garanta que `fusionlogo.png` e `fusionico.ico` estejam na raiz (já referenciados pelo site).
@@ -44,4 +43,3 @@ Você tem duas opções simples:
 - `Dockerfile` — Imagem Nginx para servir estático
 - `nginx.conf` — Configuração com gzip e cache leve
 - `.dockerignore` — Ignora arquivos não necessários no build
-

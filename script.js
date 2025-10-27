@@ -10,10 +10,10 @@ document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('whatsapp-main'),
   ].filter(Boolean);
 
-  const defaultNumber = 'SEU_NUMERO_AQUI'; // Substitua por 5599999999999
+  const defaultNumber = '5521991779372';
   const base = `https://wa.me/${defaultNumber}`;
   const params = new URLSearchParams({
-    text: `Quero falar sobre a Fusion - vim da landing: ${location.href}`,
+    text: `Quero falar sobre a Landingpage PRO - vim da landing: ${location.href}`,
   });
 
   whatsappBtns.forEach((btn) => {
@@ -26,4 +26,3 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 });
-
