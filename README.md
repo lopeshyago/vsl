@@ -1,6 +1,6 @@
 # Landingpage PRO (VSL + WhatsApp X1)
 
-Landing page estática, moderna e responsiva, com CTA único para WhatsApp. Inclui `Dockerfile` e configuração Nginx para deploy via EasyPanel.
+Landing page estática, moderna e responsiva, com CTA único para WhatsApp. Inclui `Dockerfile` simples para deploy via EasyPanel (sem Nginx customizado).
 
 ## Ajustes
 
@@ -24,15 +24,14 @@ docker run --rm -p 8080:80 fusion-landing
 
 Você tem duas opções simples:
 
-1) App Docker (recomendado):
+1) App Docker (simples):
    - No EasyPanel, crie um novo App → Dockerfile.
    - Conecte ao seu repositório Git (ou envie os arquivos).
    - Porta interna: `80`.
-   - Variáveis de ambiente: não é necessário.
-   - Deploy. O Nginx serve o conteúdo estático.
+   - Deploy. A imagem Nginx padrão serve o conteúdo estático (sem conf customizada).
 
-2) App estático (se disponível na sua instalação):
-   - Suba os arquivos estáticos (`index.html`, `styles.css`, `script.js`, ícones) no app.
+2) App estático (se disponível):
+   - Suba os arquivos estáticos (`index.html`, `styles.css`, `script.js`, `fusionlogo.png`, `fusionico.ico`).
    - Aponte o domínio para o app.
 
 ## Estrutura
@@ -41,5 +40,4 @@ Você tem duas opções simples:
 - `styles.css` — Estilos responsivos
 - `script.js` — Utilidades (ano no footer e construção do link WhatsApp)
 - `Dockerfile` — Imagem Nginx para servir estático
-- `nginx.conf` — Configuração com gzip e cache leve
 - `.dockerignore` — Ignora arquivos não necessários no build
